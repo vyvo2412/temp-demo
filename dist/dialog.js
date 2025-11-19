@@ -1,0 +1,2 @@
+Office.onReady(function(){Office.context.ui.addHandlerAsync(Office.EventType.DialogParentMessageReceived,function(e){console.log("Message received from parent:",e.message),"ready"===e.message&&console.log("Parent is ready!")}),document.getElementById("send-message").onclick=function(){Office.context.ui.messageParent("ready")},document.getElementById("close-dialog").onclick=function(){Office.context.ui.messageParent(JSON.stringify({action:"close"}))}});
+//# sourceMappingURL=dialog.js.map
